@@ -1,0 +1,17 @@
+{
+  "name": "api-pagination-cursor-keyset",
+  "displayName": "Scalable Cursor and Keyset Pagination vs Offset Pitfalls (Phân trang Cursor và Keyset Mở rộng Cao Khắc phục Nhược điểm OFFSET)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-pagination-cursor-keyset",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Scalable Cursor and Keyset Pagination vs Offset Pitfalls | Phân trang Cursor và Keyset Mở rộng Cao Khắc phục Nhược điểm OFFSET - Triển khai phân trang cursor và keyset tất định cho tập",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-pagination-cursor-keyset (Phân trang Cursor và Keyset Mở rộng Cao Khắc phục Nhược điểm OFFSET) to my current task",
+    "Validate inputs and checklist for api-pagination-cursor-keyset"
+  ]
+}
